@@ -1,0 +1,29 @@
+.view-applicants {
+    width: 80%;
+    margin: 30px auto;
+}
+
+.view-applicants h1 {
+    text-align: center;
+    color: #0d47a1;
+    margin-bottom: 30px;
+}
+
+.applicant-card {
+    background: #ffffff;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0px 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.applicant-card h2 {
+    color: #1565c0;
+    margin-bottom: 15px;
+}
+
+.applicant-card p {
+    margin: 8px 0;
+    font-size: 16px;
+}
+

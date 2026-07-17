@@ -1,0 +1,80 @@
+.company-dashboard{
+    background:#f4f7fb;
+    min-height:100vh;
+    padding:40px;
+}
+
+.dashboard-title{
+    text-align:center;
+    color:#0d47a1;
+    margin-bottom:40px;
+}
+
+.dashboard-container{
+    display:flex;
+    justify-content:center;
+    gap:40px;
+    flex-wrap:wrap;
+}
+
+.company-profile{
+    width:380px;
+    background:white;
+    border-radius:15px;
+    padding:30px;
+    text-align:center;
+    box-shadow:0 5px 15px rgba(0,0,0,.2);
+}
+
+.company-logo{
+    width:120px;
+    height:120px;
+    border-radius:50%;
+    margin-bottom:20px;
+}
+
+.company-profile h2{
+    color:#0d47a1;
+}
+
+.company-profile p{
+    text-align:left;
+    font-size:17px;
+    margin:12px 0;
+}
+
+.company-actions{
+    width:320px;
+    background:white;
+    border-radius:15px;
+    padding:30px;
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+    box-shadow:0 5px 15px rgba(0,0,0,.2);
+}
+
+.company-actions button{
+    padding:15px;
+    border:none;
+    border-radius:8px;
+    background:#1976d2;
+    color:white;
+    font-size:17px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.company-actions button:hover{
+    background:#0d47a1;
+    transform:scale(1.03);
+}
+
+.logout-btn{
+    background:#d32f2f !important;
+}
+
+.logout-btn:hover{
+    background:#b71c1c !important;
+}
+

@@ -1,0 +1,55 @@
+.post-job-container{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+    background:#f4f7fb;
+}
+
+.post-job-card{
+    width:450px;
+    background:#fff;
+    padding:35px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+.post-job-card h2{
+    text-align:center;
+    color:#0d47a1;
+    margin-bottom:25px;
+}
+
+.post-job-card form{
+    display:flex;
+    flex-direction:column;
+}
+
+.post-job-card input{
+    padding:12px;
+    margin-bottom:15px;
+    border:1px solid #ccc;
+    border-radius:8px;
+    font-size:16px;
+}
+
+.post-job-card input:focus{
+    border-color:#1976d2;
+    outline:none;
+}
+
+.post-job-card button{
+    padding:12px;
+    border:none;
+    border-radius:8px;
+    background:#1976d2;
+    color:white;
+    font-size:17px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.post-job-card button:hover{
+    background:#0d47a1;
+}
+
